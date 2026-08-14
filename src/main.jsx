@@ -5,11 +5,11 @@ import './styles.css';
 import './violet-theme.css';
 
 const levels=[
-  {name:'Little Lock',target:10,numbers:[2,3,4,6]},
-  {name:'Garden Gate',target:15,numbers:[3,5,7,9]},
-  {name:'Library Vault',target:20,numbers:[3,5,7,8,12]},
-  {name:'Study Safe',target:25,numbers:[4,6,8,10,15]},
-  {name:'Final Combination',target:30,numbers:[5,7,9,11,14,16]}
+  {name:'Signal Lock',target:28,numbers:[3,5,8,10,12,15]},
+  {name:'Cipher Gate',target:36,numbers:[4,6,7,9,11,14,18]},
+  {name:'Archive Vault',target:44,numbers:[3,5,8,10,13,16,19,22]},
+  {name:'Research Safe',target:52,numbers:[4,6,9,11,14,17,20,23]},
+  {name:'Master Combination',target:61,numbers:[5,7,9,12,15,18,21,25]}
 ];
 const pseudo=['search(index, sum, subset)','if sum = target: record solution','if index = n or sum > target: return','include number[index] and recurse','exclude number[index] and recurse','backtrack'];
 const fmt=n=>`${n.toFixed(3)} ms`;
